@@ -1,0 +1,27 @@
+# Face Detection Project Dependencies
+# ===================================
+
+# Core computer vision library
+opencv-python==4.8.1.78
+
+# Alternative OpenCV installation (if opencv-python doesn't work)
+# opencv-contrib-python==4.8.1.78
+
+# Image processing and manipulation
+numpy==1.24.3
+Pillow==10.0.1
+
+# Optional: For advanced image processing
+# scikit-image==0.21.0
+
+# Optional: For GUI applications
+# tkinter (usually comes with Python)
+
+# Optional: For web interface
+# flask==2.3.3
+# streamlit==1.28.1
+
+# Development and testing
+# pytest==7.4.2
+# black==23.7.0
+# flake8==6.0.0
